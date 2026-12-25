@@ -1,5 +1,21 @@
 # Phase 21 · Project 17 — Predictive Maintenance
 
+## Project Results
+
+### Predictive Maintenance Dashboard
+
+![Predictive Maintenance](Predictive_Maintenance_Overview.png)
+
+### Problem 1: Equipment Failure Prediction
+
+Classification of equipment failure risk using
+historical industrial sensor measurements.
+
+### Problem 2: Temperature Forecasting
+
+Regression and time series forecasting of
+equipment temperature measurements.
+
 Advanced educational portfolio project using **real industrial air-compressor sensor measurements** from an operational metro train, machine learning, time series analysis and robust evaluation. The original source archive and all derived datasets are included.
 
 ## Quick start (Windows PowerShell)
