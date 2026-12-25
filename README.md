@@ -4,7 +4,7 @@
 
 ### Predictive Maintenance Dashboard
 
-![Predictive Maintenance](Predictive_Maintenance_Overview.png)
+![Predictive Maintenance](reports/figures/13_predictive_maintenance_overview.png)
 
 ### Problem 1: Equipment Failure Prediction
 
