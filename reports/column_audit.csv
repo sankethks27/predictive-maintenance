@@ -1,0 +1,18 @@
+source_column,dtype,missing,role
+Unnamed: 0,int64,0,row_index
+timestamp,datetime64[ns],0,timestamp
+TP2,float64,0,sensor
+TP3,float64,0,sensor
+H1,float64,0,sensor
+DV_pressure,float64,0,sensor
+Reservoirs,float64,0,sensor
+Oil_temperature,float64,0,sensor
+Motor_current,float64,0,sensor
+COMP,float64,0,sensor
+DV_eletric,float64,0,sensor
+Towers,float64,0,sensor
+MPG,float64,0,sensor
+LPS,float64,0,sensor
+Pressure_switch,float64,0,sensor
+Oil_level,float64,0,sensor
+Caudal_impulses,float64,0,sensor

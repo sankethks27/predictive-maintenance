@@ -1,0 +1,5 @@
+evaluation,split,eligible_windows,eligible_observation_days,alert_windows,alert_episodes,no_event_episodes,events_with_eligible_windows,events_detected,no_event_episodes_per_eligible_day
+selected_validation_cutoff,validation,1881,19.59375,655,118,113,1,1,5.76714513556619
+selected_validation_cutoff,test,4071,42.40625,2295,312,312,1,0,7.35740604274134
+selected_default_cutoff,test,4071,42.40625,1686,354,354,1,0,8.34782608695652
+majority_baseline,test,4071,42.40625,0,0,0,1,0,0

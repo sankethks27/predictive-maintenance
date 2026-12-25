@@ -1,0 +1,18 @@
+test_01_source_archive (test_project.ProjectTests.test_01_source_archive) ... ok
+test_02_complete_aggregate_grid (test_project.ProjectTests.test_02_complete_aggregate_grid) ... ok
+test_03_causal_features_and_gap_rule (test_project.ProjectTests.test_03_causal_features_and_gap_rule) ... ok
+test_04_endpoint_boundaries (test_project.ProjectTests.test_04_endpoint_boundaries) ... ok
+test_05_chronological_label_and_coverage (test_project.ProjectTests.test_05_chronological_label_and_coverage) ... ok
+test_06_model_schema_and_validation_choice (test_project.ProjectTests.test_06_model_schema_and_validation_choice) ... ok
+test_07_frozen_cutoff (test_project.ProjectTests.test_07_frozen_cutoff) ... ok
+test_08_classification_replay_and_metrics (test_project.ProjectTests.test_08_classification_replay_and_metrics) ... ok
+test_09_episode_and_event_reconciliation (test_project.ProjectTests.test_09_episode_and_event_reconciliation) ... ok
+test_10_forecast_dataset_exact (test_project.ProjectTests.test_10_forecast_dataset_exact) ... ok
+test_11_forecast_replay_and_metrics (test_project.ProjectTests.test_11_forecast_replay_and_metrics) ... ok
+test_12_provenance_and_license (test_project.ProjectTests.test_12_provenance_and_license) ... ok
+test_13_notebook_reconciliation (test_project.ProjectTests.test_13_notebook_reconciliation) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 20.325s
+
+OK

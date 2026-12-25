@@ -1,0 +1,13 @@
+{
+ "seed": 42,
+ "bin_minutes": 15,
+ "minimum_readings_per_bin": 45,
+ "lookback_hours": 4,
+ "prediction_horizon_hours": 24,
+ "post_incident_exclusion_hours": 24,
+ "train_end": "2020-06-01 00:00:00",
+ "validation_end": "2020-07-01 00:00:00",
+ "selection_metric": "average_precision",
+ "threshold_metric": "f2",
+ "usage": "Historical educational benchmark only; not for operation, maintenance scheduling or safety decisions."
+}

@@ -1,0 +1,16 @@
+split,label_status,windows
+train,insufficient_history,3360
+train,eligible,7869
+train,active_report,123
+train,post_report_excluded,192
+train,horizon_embargo,71
+validation,insufficient_history,596
+validation,eligible,1881
+validation,active_report,211
+validation,post_report_excluded,96
+validation,horizon_embargo,96
+test,eligible,4071
+test,insufficient_history,1686
+test,active_report,19
+test,post_report_excluded,96
+test,horizon_embargo,97

@@ -1,0 +1,5 @@
+evaluation,split,event_id,reported_start,eligible_pre_report_windows,flagged_pre_report_windows,detected_before_report,first_alert_window_end,earliest_lead_hours,latest_lead_hours
+selected_validation_cutoff,validation,E3,2020-06-05 10:00:00,96,55,True,2020-06-04 10:15:00,23.75,0.5
+selected_validation_cutoff,test,E4,2020-07-15 14:30:00,52,0,False,,,
+selected_default_cutoff,test,E4,2020-07-15 14:30:00,52,0,False,,,
+majority_baseline,test,E4,2020-07-15 14:30:00,52,0,False,,,

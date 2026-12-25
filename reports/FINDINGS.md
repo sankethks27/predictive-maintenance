@@ -1,0 +1,9 @@
+# Executive findings — predictive maintenance
+
+- Real MetroPT-3 archive: 1,516,948 readings, 15 sensor signals, four listed air-leak incidents. 20,464 15-minute bins, 16,842 valid by row coverage, 3,374 empty. 88 trailing features; 13,821 eligible classification windows, 276 positives. Chronological train/validation/test: 7,869/1,881/4,071.
+- Validation AP highest non-baseline balanced histogram gradient boosting .078561, followed weighted RF .076274. Baseline .051037. Logistic and isolation forest below baseline. Validation F2 .26468 and 55/96 E3 positive windows detected.
+- On untouched later test: one reported onset E4 with only 52/96 eligible decisions. Selected cutoff flags none of 52 positive windows; 2,295/4,019 no-report windows flagged, 312 contiguous no-report episodes. AP .007042 vs prior .012773, AUC .073842 vs .500, accuracy 42.35% vs 98.72%. Neither cutoff nor baseline detects E4. The ranking was worse than baseline. Retain negative result; do not invert/test-tune the model or report an operational lead time.
+- No-event alert windows/episodes are relative to reported onsets, not independently verified false safety alarms. Only one held-out incident, no meaningful broad incident detection estimate. No iid bootstrap due correlated overlapping windows and tiny episode count.
+- Separate exploratory next-hour oil-temperature regression: best validation ML random forest; validation persistence MAE .6213°C vs ML 1.0068°C. Test ML MAE .8810°C, RMSE 1.3187°C, R² .7203; persistence MAE .7270°C, RMSE 1.1052°C, R² .8035. Persistence is superior, so no claimed ML advantage or implication for incident prediction.
+
+Conclusion: valuable demonstration of reproducible, leakage-aware time-series modeling and the importance of meaningful baselines. Insufficient evidence for operational maintenance and safety decisions. Source and license in data/ATTRIBUTION.md.

@@ -1,0 +1,20 @@
+{
+ "source": "MetroPT-3 Dataset; Narjes Davari, Bruno Veloso, Rita Ribeiro, Joao Gama",
+ "doi": "10.24432/C5VW3R",
+ "dataset_url": "https://archive.ics.uci.edu/dataset/791/metropt+3+dataset",
+ "download_url": "https://archive.ics.uci.edu/static/public/791/metropt+3+dataset.zip",
+ "license": "CC BY 4.0",
+ "archive_name": "metropt3.zip",
+ "archive_bytes": 218381995,
+ "archive_sha256": "aab991a970e58210de853bb8078ce0e63abb4d9412fdc5c79792dae3d8e1721a",
+ "members": [
+  {"name": "MetroPT3(AirCompressor).csv", "bytes": 218300507, "sha256": "db30ccb4ea402e3c8bf2c99db06e288d4f2a772f6928f9dbe26a920d69793e24"},
+  {"name": "Data Description_Metro.pdf", "bytes": 81208, "sha256": "b00fac0e8899854078309bef4adaa480d82ecf14dc81c5097c3646973e824127"}
+ ],
+ "rows": 1516948,
+ "source_columns": 17,
+ "signals": 15,
+ "incident_reports": 4,
+ "incident_source": "UCI dataset page Additional Information / Failure Information",
+ "notes": "All readings preserved in original archive. Derived event IDs E1-E4; source E2 maintenance note date inconsistent, no correction inferred."
+}

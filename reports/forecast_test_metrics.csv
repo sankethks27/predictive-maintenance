@@ -1,0 +1,3 @@
+model,evaluation,windows,mae_c,rmse_c,r2,mean_error_c
+Random forest regressor,best_ml_validation,4085,0.880999983423863,1.3186681882658,0.720286177146724,-0.311528683485778
+Trailing one-hour mean (persistence),persistence,4085,0.727006418837727,1.10515247200211,0.803534060652899,-0.0146167799429063
