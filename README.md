@@ -92,7 +92,7 @@ One asset, four listed incidents, unknown true fault onset and label-release tim
 
 Explore the interactive Predictive Maintenance Analytics Dashboard.
 
-**[Launch Live Dashboard](YOUR_LIVE_STREAMLIT_URL)**
+**[Launch Live Dashboard](https://sanketh-predictive-maintenance.streamlit.app/)**
 
 ### Dashboard Features
 
