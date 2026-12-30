@@ -87,3 +87,25 @@ Persistence is the better validation and test forecasting baseline. Do not assum
 
 ## Responsible use
 One asset, four listed incidents, unknown true fault onset and label-release time, incomplete observation, strongly correlated windows and unreported events. No operational decisions, maintenance scheduling, equipment control, safety alerts or RUL forecasts. A successful regression forecast is not a reliable incident warning. Prospective multi-asset research, engineering review and safety validation needed. Preserve dataset attribution under CC BY 4.0.
+
+## 🚀 Live Application — Streamlit Community Cloud
+
+Explore the interactive Predictive Maintenance Analytics Dashboard.
+
+**[Launch Live Dashboard](YOUR_LIVE_STREAMLIT_URL)**
+
+### Dashboard Features
+
+- 📊 Industrial sensor data overview
+- ⚙️ Equipment failure classification evaluation
+- 🌡️ Temperature forecasting comparison
+- 📈 Incident and alert workload analysis
+- 🔍 Data quality assessment
+- 📋 Model card and responsible AI limitations
+- 📥 Historical evaluation report downloads
+
+### Technology Stack
+
+Python · Pandas · Streamlit · Machine Learning · Time Series Analysis
+
+**Important:** This is a historical research dashboard. It does not provide live equipment monitoring, operational failure predictions or maintenance recommendations.
